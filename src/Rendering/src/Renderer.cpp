@@ -14,11 +14,11 @@ namespace pong::rendering
 		Color constexpr BACKGROUND_COLOR = DARKGRAY;
 		Color constexpr WINDOW_BACKGROUND_COLOR = BLACK;
 
+		float constexpr SCORE_Y = 100.0F;
+
 		RenderTexture2D target;
 		float logicalWidth;
 		float logicalHeight;
-
-		float SCORE_Y = 100.0F;
 	}
 
 	Renderer::~Renderer()
